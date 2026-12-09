@@ -66,4 +66,4 @@ An Excel dashboard was developed to present key performance indicators and visua
 
 ## Dashboard Preview
 
-![Excel Sales Dashboard](Sales dashboard.png)
+![Sales Dashboard](Sales dashboard.png)
