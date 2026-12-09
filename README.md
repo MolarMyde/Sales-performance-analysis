@@ -1,5 +1,5 @@
 # Sales Performance Analysis Using Microsoft Excel
-
+ 
 ## 1. Project Overview
 
 This project focuses on cleaning, validating, analysing, and visualising sales data using Microsoft Excel.
