@@ -63,3 +63,7 @@ An Excel dashboard was developed to present key performance indicators and visua
 **Completed:** Excel data cleaning, analysis, and dashboard development.
 
 **Next phase:** Recreate and enhance the analysis using Microsoft Power BI.
+
+## Dashboard Preview
+
+![Excel Sales Dashboard](Sales dashboard.png)
